@@ -19,6 +19,7 @@ public class Zoom extends Module {
     public final BooleanSetting ease = register(new BooleanSetting("Ease Animation", true));
 
     private boolean zoomActive;
+    private boolean prevKeyDown;
     private float currentMul = 1.0F;
 
     public Zoom() {
@@ -30,10 +31,12 @@ public class Zoom extends Module {
     public void onTick() {
         long handle = mc.getWindow().getHandle();
         boolean down = GLFW.glfwGetKey(handle, GLFW.GLFW_KEY_C) == GLFW.GLFW_PRESS && mc.currentScreen == null;
+        boolean pressed = down && !prevKeyDown;
+        prevKeyDown = down;
+
         if (mode.is("Hold")) {
             zoomActive = down;
-        } else if (down) {
-            // edge-detected toggle handled in MinecraftClientMixin via tick boundary; do simple toggle here
+        } else if (pressed) {
             zoomActive = !zoomActive;
         }
 
