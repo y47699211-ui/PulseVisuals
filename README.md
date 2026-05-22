@@ -1,4 +1,4 @@
-# Pulse Visuals
+# Aris Visuals
 
 A cosmetic-only Fabric client for **Minecraft 1.21.4**.
 
@@ -31,10 +31,10 @@ All HUD elements can be moved with the **HUD Editor** (`F4` by default).
 - Categories (Visual / HUD / Render / Misc)
 - Toggles, sliders, mode cyclers, color presets
 - Right-click a module to pin its settings panel
-- Settings persist across launches in `~/.minecraft/config/pulsevisuals.json`
+- Settings persist across launches in `~/.minecraft/config/arisvisuals.json`
 
 ### Menus
-- Custom title screen with animated grid and Pulse logo
+- Custom title screen with animated grid and Aris logo
 - Pause menu pulse accent (toggleable)
 
 ## Default key binds
@@ -45,7 +45,7 @@ All HUD elements can be moved with the **HUD Editor** (`F4` by default).
 | `F4`           | Open HUD Editor       |
 | `C` (held)     | Activate Zoom         |
 
-All can be rebound in `Options → Controls → Pulse Visuals`.
+All can be rebound in `Options → Controls → Aris Visuals`.
 
 ## Build
 
@@ -55,7 +55,7 @@ Requires **JDK 21**.
 ./gradlew build
 ```
 
-The compiled jar lands in `build/libs/pulsevisuals-<version>.jar`. Drop it into
+The compiled jar lands in `build/libs/arisvisuals-<version>.jar`. Drop it into
 your Fabric mods folder along with `fabric-api`.
 
 ## Compatibility

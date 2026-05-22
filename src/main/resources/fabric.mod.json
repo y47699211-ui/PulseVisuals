@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "pulsevisuals",
+  "id": "arisvisuals",
   "version": "${version}",
-  "name": "Pulse Visuals",
+  "name": "Aris Visuals",
   "description": "A cosmetic / visuals-only Fabric client for Minecraft 1.21.4. Includes HUD, ClickGUI, custom menus, zoom, full bright, no fog, no hurt-cam, freelook, animations and more.",
   "authors": [
     "y47699211-ui"
@@ -13,18 +13,18 @@
     "issues": "https://github.com/y47699211-ui/PulseVisuals/issues"
   },
   "license": "MIT",
-  "icon": "assets/pulsevisuals/icon.png",
+  "icon": "assets/arisvisuals/icon.png",
   "environment": "client",
   "entrypoints": {
     "main": [
-      "dev.pulse.visuals.PulseVisuals"
+      "dev.aris.visuals.ArisVisuals"
     ],
     "client": [
-      "dev.pulse.visuals.PulseVisualsClient"
+      "dev.aris.visuals.ArisVisualsClient"
     ]
   },
   "mixins": [
-    "pulsevisuals.mixins.json"
+    "arisvisuals.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.16.0",

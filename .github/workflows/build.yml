@@ -38,6 +38,6 @@ jobs:
         if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: pulsevisuals
+          name: arisvisuals
           path: build/libs/*.jar
           if-no-files-found: error
